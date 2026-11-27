@@ -31,7 +31,7 @@ Toulouse, France $dot$ #text("+33 7 59 89 69 44") \
 
 #section("Profile")
 #pad(left:10pt, right:5pt)[
-M1 student in Applied Economics at Toulouse School of Economics and economics graduate of Aryabhatta College, University of Delhi. Applied work in econometrics and equilibrium modelling: a cartel–fringe model of strategic suppliers in Julia/JuMP, and a nine-country panel built from heterogeneous country-level sources.
+M1 student in Applied Economics at Toulouse School of Economics and economics graduate of Aryabhatta College, University of Delhi. Applied work in econometrics and equilibrium modelling: a cartel–fringe resource-extraction model in Julia/JuMP, and a nine-country panel built from heterogeneous country-level sources.
 ]
 
 #section("Education")
