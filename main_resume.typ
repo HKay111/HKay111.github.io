@@ -25,13 +25,13 @@
 #align(center)[
   #text(size: 16.5pt, weight: "bold")[HRIDAYAM KAPILA] \
   #link("mailto:kapilahridayam@gmail.com")[kapilahridayam\@gmail.com] $dot$ #link("https://www.linkedin.com/in/hridayam-kapila-hkay")[LinkedIn] $dot$ #link("https://hkay111.github.io/")[Website] $dot$ #link("https://github.com/HKay111")[GitHub] \
-Toulouse, France $dot$ #text("+33 7 59 89 69 44") \
+  Toulouse, France $dot$ #text("+33 7 59 89 69 44") \
 #link("https://orcid.org/0009-0006-8532-163X")[ORCID: 0009-0006-8532-163X]
 ]
 
 #section("Profile")
 #pad(left:10pt, right:5pt)[
-M1 student in Applied Economics at Toulouse School of Economics and economics graduate of Aryabhatta College, University of Delhi. Applied work in econometrics and equilibrium modelling: a cartel–fringe resource-extraction model in Julia/JuMP, and a nine-country panel built from heterogeneous country-level sources.
+M1 student in Applied Economics at Toulouse School of Economics and economics graduate of Aryabhatta College, University of Delhi. Applied work in econometrics and equilibrium modelling: a nine-country panel assembled from heterogeneous national sources, and a cartel–fringe resource-extraction model in Julia/JuMP.
 ]
 
 #section("Education")
@@ -39,9 +39,9 @@ M1 student in Applied Economics at Toulouse School of Economics and economics gr
 [2026–Present],
 [M1 Applied Economics])
 
-#pad(left:10pt, right:5pt)[Fee waiver for 2026–27. TOEFL iBT 108/120 (C1). \
-S1 coursework: Game Theory, Environmental Economics, Markov Chains. \
-S2 coursework: Program Evaluation, Public Economics, Environmental and Resource Economics.]
+#pad(left:10pt, right:5pt)[Fee waiver for 2026–27. \
+S1 coursework: Theory of Incentives, Game Theory, Environmental Economics. \
+S2 coursework: Empirical IO, Environmental and Resource Economics, Advanced Microeconomics.]
 
 #entry([Aryabhatta College, University of Delhi],
 [2022–2026],
@@ -57,22 +57,22 @@ Selected coursework: Advanced Econometrics, Introduction to Causal Inference, Fo
 #section("Research Experience")
 #entry([Undergraduate Thesis],
 [Aug 2025 – May 2026],
-[Carbon Emissions in Africa: EKC and Regional Integration #h(1fr) Supervisor: Prof. Deepika Goel \
+[#emph[Carbon Emissions in Africa: EKC and Regional Integration] #h(1fr) Supervisor: Prof. Deepika Goel \
 Two-paper thesis on carbon emissions and regional integration in a nine-country panel (2006–2022). Assembled and cleaned the panel from country-level sources, judging which series were comparable enough to keep, and estimated fully modified OLS models accounting for cross-sectional dependence, non-stationarity and endogeneity. Paper 2 finds a U-shaped income–emissions pattern and an almost one-to-one elasticity between energy use and emissions per capita. \
 - Presented at UGREE 2026, University of Delhi.])
 
 #section("Projects")
-#entry([Cartel-Fringe Resource Model (Julia/JuMP) (#link("https://github.com/HKay111/Cartel-Fringe-Model")[GitHub])],
-[],
-[Built a T-period cartel–fringe model of resource extraction in Julia/JuMP (Salant 1976; Hotelling 1931) with complementarity conditions for fringe supply, solving counterfactual extraction paths under tax scenarios.])
-
 #entry([INR/USD Macroeconomic Analysis: OLS and VAR (R) (#link("https://github.com/HKay111/IGD-Project")[OLS] | #link("https://github.com/HKay111/Macroeconomic-Analysis-R")[VAR])],
 [],
-[Assembled and cleaned monthly macro-financial series in R; rebuilt the levels OLS as a stationary specification after unit-root diagnostics, then a VAR with the IIP growth cycle, using ADF/KPSS, block Granger and Newey-West tests.])
+[Assembled and cleaned monthly macro-financial series in R. Rebuilt the levels OLS as a stationary specification after unit-root diagnostics, then a VAR with the IIP growth cycle, using ADF/KPSS, block Granger and Newey-West tests.])
+
+#entry([Cartel-Fringe Resource Model (Julia/JuMP) (#link("https://github.com/HKay111/Cartel-Fringe-Model")[GitHub])],
+[],
+[Built a T-period cartel–fringe model of resource extraction in Julia/JuMP, following Salant (1976) and Hotelling (1931), with complementarity conditions for fringe supply, solving counterfactual extraction paths under tax scenarios.])
 
 #section("Skills")
-#pad(left:10pt)[*Languages:* Hindi (Native), English (Fluent), Punjabi (Elementary), French (Elementary) \
-*Technical Skills:* Excel, R, Stata, Julia (JuMP), Tableau, EViews, Git/GitHub, LaTeX.]
+#pad(left:10pt)[*Languages:* Hindi (Native), English (Fluent, TOEFL iBT 108/120, C1), Punjabi (Elementary), French (Elementary) \
+*Technical Skills:* Stata, R, Excel, Julia (JuMP), Tableau, EViews, Git/GitHub, LaTeX, Typst.]
 
 #section("Leadership")
 #entry([Class Delegate, M1 Applied Economics], [2026–Present],
@@ -80,6 +80,3 @@ Two-paper thesis on carbon emissions and regional integration in a nine-country 
 
 #entry([Co-Founder and Vice President, Placement Unit], [Sep 2025 – Apr 2026],
 [Aryabhatta College, University of Delhi. Established the unit linking students with internships and careers.])
-
-#entry([Editor-in-Chief, Mind Over Matter (Economics Society)], [Oct 2024 – Aug 2025],
-[Aryabhatta College, University of Delhi. Led the editorial team, managing content strategy and publications.])
