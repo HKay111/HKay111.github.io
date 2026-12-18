@@ -41,7 +41,7 @@ M1 student in Applied Economics at Toulouse School of Economics and economics gr
 
 #pad(left:10pt, right:5pt)[Fee waiver for 2026–27. \
 S1 coursework: Theory of Incentives, Game Theory, Environmental Economics. \
-S2 coursework: Empirical IO, Environmental and Resource Economics, Advanced Microeconomics.]
+S2 coursework: Empirical IO, Environmental and Resource Economics, Topics in Food Economics.]
 
 #entry([Aryabhatta College, University of Delhi],
 [2022–2026],
