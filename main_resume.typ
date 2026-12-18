@@ -31,7 +31,7 @@
 
 #section("Profile")
 #pad(left:10pt, right:5pt)[
-M1 student in Applied Economics at Toulouse School of Economics and economics graduate of Aryabhatta College, University of Delhi. Applied work in econometrics and equilibrium modelling: a nine-country panel assembled from heterogeneous national sources, and a cartel–fringe resource-extraction model in Julia/JuMP.
+M1 student in Applied Economics at Toulouse School of Economics and economics graduate of Aryabhatta College, University of Delhi. Applied work in econometrics and equilibrium modelling: a nine-country panel assembled from national sources, and a cartel–fringe resource-extraction model in Julia/JuMP.
 ]
 
 #section("Education")
@@ -68,7 +68,7 @@ Two-paper thesis on carbon emissions and regional integration in a nine-country 
 
 #entry([Cartel-Fringe Resource Model (Julia/JuMP) (#link("https://github.com/HKay111/Cartel-Fringe-Model")[GitHub])],
 [],
-[Built a T-period cartel–fringe model of resource extraction in Julia/JuMP, following Salant (1976) and Hotelling (1931), with complementarity conditions for fringe supply, solving counterfactual extraction paths under tax scenarios.])
+[Built a T-period cartel–fringe model of resource extraction in Julia/JuMP, following Salant (1976) and Hotelling (1931), with complementarity conditions for fringe supply, solving counterfactual extraction paths under carbon-tax scenarios.])
 
 #section("Skills")
 #pad(left:10pt)[*Languages:* Hindi (Native), English (Fluent, TOEFL iBT 108/120, C1), Punjabi (Elementary), French (Elementary) \
